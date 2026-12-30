@@ -1,0 +1,42 @@
+
+{% extends "base.html" %}
+
+{% block title %}Otomobiller | AutoVitrin{% endblock %}
+
+{% block content %}
+
+<section class="page-banner">
+    <div class="container">
+        <span class="section-label">OTOMOBİL KOLEKSİYONU</span>
+        <h1>Otomobilleri Keşfet</h1>
+        <p>Farklı markaları ve modelleri yakından incele.</p>
+    </div>
+</section>
+
+<section class="container cars-section">
+
+    <div class="search-area">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Otomobil markası veya modelini ara..."
+        >
+
+        <button type="button" id="clearSearch" class="btn btn-secondary">
+            Temizle
+        </button>
+    </div>
+
+    <p id="resultCount" class="result-count">Otomobiller yükleniyor...</p>
+
+    <div id="carList" class="car-grid">
+        <!-- Otomobiller JavaScript ile buraya eklenecek. -->
+    </div>
+
+    <p id="emptyMessage" class="empty-message" hidden>
+        Aramanızla eşleşen otomobil bulunamadı.
+    </p>
+
+</section>
+
+{% endblock %}

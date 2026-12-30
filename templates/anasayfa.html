@@ -1,0 +1,153 @@
+
+{% extends "base.html" %}
+
+{% block title %}Ana Sayfa | AutoVitrin{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <span class="hero-label">OTOMOBİL DÜNYASINA HOŞ GELDİNİZ</span>
+
+            <h1>Hayalindeki Otomobili <span>Keşfet.</span></h1>
+
+            <p>
+                Otomobiller yalnızca bir ulaşım aracı değil, aynı zamanda
+                teknoloji, tasarım ve mühendisliğin birleşimidir.
+                AutoVitrin ile farklı markaları ve modelleri yakından tanıyabilirsin.
+            </p>
+
+            <a href="/otomobiller" class="btn btn-primary">
+                Otomobilleri Keşfet
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85"
+                alt="Modern spor otomobil"
+            >
+        </div>
+    </div>
+</section>
+
+<section class="container intro-section">
+    <div class="section-heading">
+        <span class="section-label">AUTOVİTRİN</span>
+        <h2>Otomobil Tutkunlarının Buluşma Noktası</h2>
+
+        <p>
+            AutoVitrin, otomobil meraklılarının farklı araçları tanıması,
+            teknik özellikleri incelemesi ve otomobil dünyası hakkında
+            bilgi edinmesi amacıyla hazırlanmıştır.
+        </p>
+
+        <p>
+            Sitemizde farklı üreticilerin modellerini inceleyebilir,
+            araçların motor bilgileri ve üretim yılları hakkında
+            bilgi edinebilirsin.
+        </p>
+    </div>
+
+    <div class="car-count">
+        <h3>{{ sayi }}</h3>
+        <p>Veritabanımızda kayıtlı otomobil</p>
+    </div>
+</section>
+
+<section class="container showcase-section">
+    <div class="section-heading">
+        <span class="section-label">OTOMOBİL DÜNYASI</span>
+        <h2>Her Tarza Uygun Bir Otomobil</h2>
+        <p>
+            Performans, konfor ve günlük kullanım için farklı otomobil
+            türlerini keşfet.
+        </p>
+    </div>
+
+    <div class="showcase-grid">
+
+        <div class="showcase-card">
+            <img
+                src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=85"
+                alt="BMW otomobil"
+            >
+            <div class="showcase-info">
+                <h3>Sportif Tasarım</h3>
+                <p>Performans ve sürüş keyfini bir araya getiren otomobiller.</p>
+            </div>
+        </div>
+
+        <div class="showcase-card">
+            <img
+                src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=85"
+                alt="Mercedes-Benz otomobil"
+            >
+            <div class="showcase-info">
+                <h3>Konfor ve Teknoloji</h3>
+                <p>Modern donanımları ve konforuyla öne çıkan modeller.</p>
+            </div>
+        </div>
+
+        <div class="showcase-card">
+            <img
+                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=85"
+                alt="Porsche spor otomobil"
+            >
+            <div class="showcase-info">
+                <h3>Performans</h3>
+                <p>Güçlü motorları ve dikkat çekici tasarımlarıyla spor otomobiller.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container feature-section">
+    <div class="section-heading">
+        <span class="section-label">NELER SUNUYORUZ?</span>
+        <h2>AutoVitrin Özellikleri</h2>
+    </div>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <h3>Markaları Tanı</h3>
+            <p>
+                Farklı otomobil üreticilerini ve markaların öne çıkan
+                modellerini incele.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Modelleri İncele</h3>
+            <p>
+                Otomobillerin motor bilgileri, üretim yılları ve
+                açıklamalarına ulaş.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Yeni Otomobil Ekle</h3>
+            <p>
+                Otomobil ekleme formunu kullanarak koleksiyona
+                yeni araç kayıtları kazandır.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <h2>Otomobil Dünyasını Keşfetmeye Başla</h2>
+        <p>
+            Farklı markaları, modelleri ve teknik özellikleri
+            AutoVitrin üzerinden incele.
+        </p>
+        <a href="/otomobiller" class="btn btn-primary">
+            Tüm Otomobiller
+        </a>
+    </div>
+</section>
+
+{% endblock %}

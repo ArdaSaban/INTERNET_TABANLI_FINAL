@@ -1,0 +1,85 @@
+
+{% extends "base.html" %}
+
+{% block title %}Otomobil Ekle | AutoVitrin{% endblock %}
+
+{% block content %}
+
+<section class="page-banner">
+    <div class="container">
+        <span class="section-label">KOLEKSİYONUNU GENİŞLET</span>
+        <h1>Yeni Otomobil Ekle</h1>
+        <p>Otomobil bilgilerini doldurarak koleksiyona yeni bir kayıt ekle.</p>
+    </div>
+</section>
+
+<section class="container form-section">
+
+    <div class="form-card">
+        <h2>Otomobil Bilgileri</h2>
+        <p class="form-description">Lütfen otomobilin bilgilerini eksiksiz gir.</p>
+
+        <form id="carForm">
+
+            <div class="form-group">
+                <label for="marka">Marka</label>
+                <input
+                    type="text"
+                    id="marka"
+                    placeholder="Örn: BMW"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="model">Model</label>
+                <input
+                    type="text"
+                    id="model"
+                    placeholder="Örn: 320i"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="aciklama">Açıklama</label>
+                <textarea
+                    id="aciklama"
+                    rows="4"
+                    placeholder="Otomobil hakkında kısa bilgi..."
+                    required
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="motor">Motor Bilgisi</label>
+                <input
+                    type="text"
+                    id="motor"
+                    placeholder="Örn: 2.0L Benzinli"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="yil">Üretim Yılı</label>
+                <input
+                    type="number"
+                    id="yil"
+                    min="1886"
+                    max="2026"
+                    placeholder="Örn: 2024"
+                >
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Otomobili Kaydet
+            </button>
+
+            <p id="formMessage" class="form-message" role="status"></p>
+
+        </form>
+    </div>
+
+</section>
+
+{% endblock %}

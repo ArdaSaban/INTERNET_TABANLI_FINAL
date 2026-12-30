@@ -1,0 +1,713 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d1117;
+    color: #f1f1f1;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Menü */
+
+.site-header {
+    background: #111820;
+    border-bottom: 1px solid #29323d;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ff6b24;
+}
+
+.main-nav {
+    display: flex;
+    gap: 28px;
+}
+
+.main-nav a {
+    color: #d1d5db;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    color: #ff6b24;
+}
+
+/* Ana sayfa */
+
+.hero {
+    padding: 75px 0;
+    background: linear-gradient(120deg, #111820, #1a2733);
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-label,
+.section-label {
+    color: #ff6b24;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #ff6b24;
+}
+
+.hero p {
+    color: #b8c0ca;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    padding: 13px 24px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #ff6b24;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #e6530e;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #293542;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #3b4a5a;
+}
+
+/* Tanıtım alanı */
+
+.intro-section {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #aeb8c4;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background: #17212b;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #293542;
+}
+
+.feature-card h3 {
+    color: #ff6b24;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #b8c0ca;
+}
+
+/* Alt çağrı alanı */
+
+.cta-section {
+    background: #17212b;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cta-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.cta-section p {
+    color: #b8c0ca;
+    margin-bottom: 25px;
+}
+
+/* Sayfa başlıkları */
+
+.page-banner {
+    background: linear-gradient(120deg, #17212b, #253545);
+    padding: 55px 0;
+}
+
+.page-banner h1 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.page-banner p {
+    color: #c1c9d2;
+}
+
+/* Otomobil listesi */
+
+.cars-section {
+    padding-top: 45px;
+    padding-bottom: 70px;
+}
+
+.search-area {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.search-area input {
+    flex: 1;
+}
+
+input,
+textarea {
+    width: 100%;
+    background: #17212b;
+    border: 1px solid #344353;
+    color: white;
+    padding: 13px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #ff6b24;
+    border-color: #ff6b24;
+}
+
+.result-count {
+    color: #b8c0ca;
+    margin: 20px 0;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.car-card {
+    background: #17212b;
+    border: 1px solid #293542;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff6b24;
+}
+
+.car-card-content {
+    padding: 24px;
+}
+
+.car-brand {
+    color: #ff6b24;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.car-card h3 {
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+.car-card p {
+    color: #b8c0ca;
+    margin-bottom: 18px;
+}
+
+.car-details {
+    border-top: 1px solid #344353;
+    padding-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #d0d6dd;
+    font-size: 14px;
+}
+
+.empty-message {
+    text-align: center;
+    color: #ff9a6c;
+    padding: 35px 0;
+}
+
+/* Form */
+
+.form-section {
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+
+.form-card {
+    max-width: 700px;
+    margin: auto;
+    background: #17212b;
+    padding: 35px;
+    border: 1px solid #293542;
+    border-radius: 12px;
+}
+
+.form-card h2 {
+    font-size: 27px;
+}
+
+.form-description {
+    color: #aeb8c4;
+    margin: 8px 0 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-message {
+    margin-top: 15px;
+}
+
+.success {
+    color: #55d68b;
+}
+
+.error {
+    color: #ff7777;
+}
+
+/* Hakkında */
+
+.about-section {
+    padding-top: 65px;
+    padding-bottom: 70px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    margin: 12px 0 20px;
+}
+
+.about-content p {
+    color: #b8c0ca;
+    margin-bottom: 15px;
+}
+
+.about-highlight {
+    background: #17212b;
+    border-left: 4px solid #ff6b24;
+    padding: 28px;
+    border-radius: 8px;
+}
+
+.about-highlight h3 {
+    color: #ff6b24;
+    margin-bottom: 12px;
+}
+
+/* Alt bilgi */
+
+.site-footer {
+    background: #111820;
+    border-top: 1px solid #29323d;
+    padding: 25px 0;
+    text-align: center;
+    color: #9ca8b5;
+    font-size: 14px;
+}
+
+/* Mobil uyum */
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        height: 240px;
+    }
+
+    .feature-grid,
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+
+    .search-area {
+        flex-direction: column;
+    }
+
+    .form-card {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 390px) {
+    .main-nav {
+        gap: 10px;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+.car-count {
+    background: #17212b;
+    border: 1px solid #ff6b24;
+    border-radius: 10px;
+    padding: 22px;
+    text-align: center;
+    max-width: 280px;
+    margin: 35px auto 0;
+}
+
+.car-count h3 {
+    color: #ff6b24;
+    font-size: 36px;
+}
+
+.car-count p {
+    color: #b8c0ca;
+}
+
+/* Ana sayfa otomobil görselleri */
+
+.showcase-section {
+    padding-top: 40px;
+    padding-bottom: 70px;
+}
+
+.showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.showcase-card {
+    background: #17212b;
+    border: 1px solid #293542;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.showcase-card:hover {
+    transform: translateY(-6px);
+    border-color: #ff6b24;
+}
+
+.showcase-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.showcase-info {
+    padding: 22px;
+}
+
+.showcase-info h3 {
+    color: #ff6b24;
+    margin-bottom: 10px;
+}
+
+.showcase-info p {
+    color: #b8c0ca;
+}
+
+.feature-section {
+    padding-top: 30px;
+    padding-bottom: 70px;
+}
+
+/* Mobil görünüm */
+
+@media (max-width: 768px) {
+    .showcase-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .showcase-card img {
+        height: 220px;
+    }
+}
+
+
+/* Hakkında sayfası geliştirmeleri */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 60px 0;
+}
+
+.about-text h2 {
+    color: #ff6b24;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.about-text h2:first-child {
+    margin-top: 0;
+}
+
+.about-text p {
+    color: #c2cad3;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid #293542;
+}
+
+.about-features {
+    padding: 40px 0 70px;
+    text-align: center;
+}
+
+.about-features h2 {
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: #17212b;
+    border: 1px solid #293542;
+    border-radius: 12px;
+    padding: 30px 22px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff6b24;
+}
+
+.feature-card h3 {
+    color: #ff6b24;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #b8c0ca;
+    line-height: 1.7;
+}
+
+.about-highlight {
+    text-align: center;
+    padding: 45px 25px;
+    margin-bottom: 60px;
+    background: #17212b;
+    border: 1px solid #293542;
+    border-radius: 14px;
+}
+
+.about-highlight h2 {
+    color: #ff6b24;
+    margin-bottom: 15px;
+}
+
+.about-highlight p {
+    color: #c2cad3;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Hakkında sayfası mobil uyumluluk */
+
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Hakkında sayfası hizalama düzeltmesi */
+
+.about-content {
+    max-width: 1150px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+
+.about-text {
+    min-width: 0;
+}
+
+.about-image {
+    min-width: 0;
+}
+
+/* Sayfa başlıklarını ortalama */
+
+.page-banner {
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.page-banner h1,
+.page-banner p {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
